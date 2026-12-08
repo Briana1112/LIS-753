@@ -28,9 +28,12 @@ h1, h2 {
 
 p {
     font-weight: bold;
-    font-size: 1.75rem;           /* 28px */
+    font-size: 1.75rem;
 }
 
+h3 {
+    font-size: 1.5rem;
+}
 
 header {
     margin-bottom: 48px;
@@ -114,6 +117,23 @@ table caption {
         flex: 0 0 200px;
     }
 }
+
+.book-recommendations {
+    margin-top: 48px;
+}
+
+.book-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.book-list li {
+    flex: 1 1 200px;
+}
+
 
 
 

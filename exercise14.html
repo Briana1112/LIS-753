@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My test page</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+        <div class="Container">
+            <header>
+                <h1>Library Events</h1>
+        <nav id="main-navigation">
+            <ul>
+                <li><a href="exercise-1.html">About us</a></li>
+                <li><a href="https://www.goodreads.com/?ref=nav_hom">More Sources</a></li>
+                <li><a href="https://www.chipublib.org/">Catalog</a></li>
+                <li><a href="exercise04.html">Our Story</a></li>
+            </ul>
+        </nav>
+
+
+            </header>
+
+            <main>
+                <div hidden id="confirmation-message"></div>
+                <article class="column">
+                    <h2>Upcoming Programs</h2>
+                    <table>
+                            <caption>Library programs this October</caption>
+                            <thead>
+                                <tr>
+                                <td>Program</td>
+                                <td>Date</td>
+                                <td>Time</td>
+                                <td>Location</td>
+                                <td></td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td>Book Club</td>
+                                <td>Oct 8</td>
+                                <td>6:30 PM</td>
+                                <td>Room A</td>
+                                <td><button type=="button" class="details-button" data-target="book-club">View Details</button></td>
+                            </tr>
+                            <tr>
+                                <td>Story Time</td>
+                                <td>Oct. 10</td>
+                                <td>10 AM</td>
+                                <td>Childrens</td>
+                                <td><button type=="button" class="details-button" data-target="story-time">View Details</button></td>
+                            </tr>
+                            <tr>
+                                <td>Computer Class</td>
+                                <td>Oct. 10</td>
+                                <td>2 PM</td>
+                                <td>Computer Lab</td>
+                                <td><button type=="button" class="details-button" data-target="computer-class">View Details</button></td>
+                            </tr>
+                            </tbody>
+                        </table>
+                        <div class="about">
+                            <h2>About these programs</h2>
+                            <p>content here...</p>
+                            <div id="book-club" class="program-details" hidden>
+                                <h3>Book Club Details</h3>
+                                <p>Some details about this event...</p>
+                            </div>
+                            <div id="story-time" class="program-details" hidden>
+                                <h3>Stoy Time Details</h3>
+                                <p>Some details about this event...</p>
+                            </div>
+                            <div id="computer-class" class="program-details" hidden>
+                                <h3>Computer Class Details</h3>
+                                <p>Some details about this event...</p>
+                            </div>
+                        </div>
+                    <section class="book-recommendations">
+                            <h2>Book Recommendations</h2>
+                            <p>Some favourites from our staff and patrons this season.</p>
+
+                            <ul class="book-list">
+                                <li>
+                                    <img src="images/hunger.jpg" alt="Cover of The Hunger Games">
+                                    <h3>The Hunger Games</h3>
+                                    <p>By Suzanne Collins</p>
+                                    <p>A 16-year-old girl living in a dystopian world, takes her sister's place in a game of survival where there is only one victor.</p>
+                                </li>
+                                <li>
+                                    <img src="images/twilight.jpg" alt="Cover of Twilight">
+                                    <h3>Twilight</h3>
+                                    <p>By Stephenie Meyer</p>
+                                    <p>A girl moves to a small town in Washingnton where she discovers the town is home to vampires and werewolves. </p>
+                                </li>
+                                <li>
+                                    <img src="images/fellowship.jpg" alt="Cover of The Fellowship of the Ring">
+                                    <h3>The Fellowship of the Ring</h3>
+                                    <p>By J.R.R. Tolkien</p>
+                                    <p>In a sleepy village in the Shire, a young Hobbit, Frodo Baggins is given the task of destroying the One Ring. A ring of great power constructed by the Dark Lord, Sauron. To destroy the ring, Frodo must journey through middle earth to toss the One Ring in the fires of Mt. Doom.</p>
+                                </li>
+                            </ul>
+                    </section>
+                </article>
+                <aside>
+                    <h2>Register</h2>
+                        <form id="registration-form">
+                            <div>
+                                <label for="registration-name">Fill in your name:</label>
+                                <input type="text" name="name" placeholder="Your Name" id="registration-name" required>
+                            </div>
+                            <div>
+                                <label for="registration-email">Fill in your email:</label>
+                                <input type="email" name="email" placeholder="Your email" id="registration-email">
+                            </div>
+                            <div>
+                                <label for="registration-program">Select a program</label>
+                                <select name="program" id="registration-program" required>
+                                    <option value="Book Club">Book Club</option>
+                                    <option value="Story Time">Story Time</option>
+                                    <option value="geneology">Geneology</option>
+                                </select>
+                            </div>
+                            <div>
+                                <input type="radio" value="in-person" name="attendance" id="in-person">
+                                <label for="in-person">In Person</label>
+                            </div>
+                            <div>
+                                <input type="radio" value="online" name="attendance" id="online">
+                                <label for="online">Online</label>
+                            </div>
+                            <div>
+                                <input type="submit" value="Register">
+                            </div>
+                        </form>
+                 </aside>
+            </main>
+        </div>
+        <script src="./script-ex-13.js"></script>
+    </body>
+</html>
